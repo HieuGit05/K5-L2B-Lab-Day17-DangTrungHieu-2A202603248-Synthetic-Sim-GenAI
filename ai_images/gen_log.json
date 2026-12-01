@@ -1,0 +1,368 @@
+{
+ "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+ "scheduler": "DPMSolverMultistep",
+ "steps": 30,
+ "guidance": 7.5,
+ "size": "768x432",
+ "negative_prompt": "cartoon, anime, illustration, painting, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, text, watermark, logo, aerial view, top-down view",
+ "images": [
+  {
+   "file": "g1_01.png",
+   "group": "g1",
+   "seed": 1000,
+   "prompt": "Vietnamese residential street, a parked bus on the right side, a small child with a school backpack stepping out from behind the bus into the road, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_01.png"
+  },
+  {
+   "file": "g1_02.png",
+   "group": "g1",
+   "seed": 1001,
+   "prompt": "Vietnamese neighborhood street, parked bus, a young kid running out from behind the parked bus, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_02.png"
+  },
+  {
+   "file": "g1_03.png",
+   "group": "g1",
+   "seed": 1002,
+   "prompt": "Vietnamese residential street, a parked bus on the right side, a small child with a school backpack stepping out from behind the bus into the road, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false
+  },
+  {
+   "file": "g1_04.png",
+   "group": "g1",
+   "seed": 1003,
+   "prompt": "Vietnamese neighborhood street, parked bus, a young kid running out from behind the parked bus, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_03.png"
+  },
+  {
+   "file": "g1_05.png",
+   "group": "g1",
+   "seed": 1004,
+   "prompt": "Vietnamese residential street, a parked bus on the right side, a small child with a school backpack stepping out from behind the bus into the road, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_04.png"
+  },
+  {
+   "file": "g1_06.png",
+   "group": "g1",
+   "seed": 1005,
+   "prompt": "Vietnamese neighborhood street, parked bus, a young kid running out from behind the parked bus, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_05.png"
+  },
+  {
+   "file": "g1_07.png",
+   "group": "g1",
+   "seed": 1006,
+   "prompt": "Vietnamese residential street, a parked bus on the right side, a small child with a school backpack stepping out from behind the bus into the road, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_06.png"
+  },
+  {
+   "file": "g1_08.png",
+   "group": "g1",
+   "seed": 1007,
+   "prompt": "Vietnamese neighborhood street, parked bus, a young kid running out from behind the parked bus, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "dư số lượng"
+  },
+  {
+   "file": "g2_01.png",
+   "group": "g2",
+   "seed": 2000,
+   "prompt": "Hanoi street at night, heavy rain, a pedestrian with an umbrella crossing the road in front of the car, wet road reflecting street lights and headlights, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g2_01.png"
+  },
+  {
+   "file": "g2_02.png",
+   "group": "g2",
+   "seed": 2001,
+   "prompt": "Vietnamese city street at night, heavy rain, people in raincoats crossing the road, wet road reflections, rain drops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g2_02.png"
+  },
+  {
+   "file": "g2_03.png",
+   "group": "g2",
+   "seed": 2002,
+   "prompt": "Hanoi street at night, heavy rain, a pedestrian with an umbrella crossing the road in front of the car, wet road reflecting street lights and headlights, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g2_03.png"
+  },
+  {
+   "file": "g2_04.png",
+   "group": "g2",
+   "seed": 2003,
+   "prompt": "Vietnamese city street at night, heavy rain, people in raincoats crossing the road, wet road reflections, rain drops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g2_04.png"
+  },
+  {
+   "file": "g2_05.png",
+   "group": "g2",
+   "seed": 2004,
+   "prompt": "Hanoi street at night, heavy rain, a pedestrian with an umbrella crossing the road in front of the car, wet road reflecting street lights and headlights, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g2_05.png"
+  },
+  {
+   "file": "g2_06.png",
+   "group": "g2",
+   "seed": 2005,
+   "prompt": "Vietnamese city street at night, heavy rain, people in raincoats crossing the road, wet road reflections, rain drops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g2_06.png"
+  },
+  {
+   "file": "g2_07.png",
+   "group": "g2",
+   "seed": 2006,
+   "prompt": "Hanoi street at night, heavy rain, a pedestrian with an umbrella crossing the road in front of the car, wet road reflecting street lights and headlights, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "dư số lượng"
+  },
+  {
+   "file": "g2_08.png",
+   "group": "g2",
+   "seed": 2007,
+   "prompt": "Vietnamese city street at night, heavy rain, people in raincoats crossing the road, wet road reflections, rain drops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "dư số lượng"
+  },
+  {
+   "file": "g3_01.png",
+   "group": "g3",
+   "seed": 3000,
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g3_01.png"
+  },
+  {
+   "file": "g3_02.png",
+   "group": "g3",
+   "seed": 3001,
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g3_02.png"
+  },
+  {
+   "file": "g3_03.png",
+   "group": "g3",
+   "seed": 3002,
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g3_03.png"
+  },
+  {
+   "file": "g3_04.png",
+   "group": "g3",
+   "seed": 3003,
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g3_04.png"
+  },
+  {
+   "file": "g3_05.png",
+   "group": "g3",
+   "seed": 3004,
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g3_05.png"
+  },
+  {
+   "file": "g3_06.png",
+   "group": "g3",
+   "seed": 3005,
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g3_06.png"
+  },
+  {
+   "file": "g3_07.png",
+   "group": "g3",
+   "seed": 3006,
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "dư số lượng"
+  },
+  {
+   "file": "g3_08.png",
+   "group": "g3",
+   "seed": 3007,
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "dư số lượng"
+  },
+  {
+   "file": "g4_01.png",
+   "group": "g4",
+   "seed": 4000,
+   "prompt": "Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g4_01.png"
+  },
+  {
+   "file": "g4_02.png",
+   "group": "g4",
+   "seed": 4001,
+   "prompt": "Vietnamese street at sunset, strong backlight sun glare, silhouettes of pedestrians and cars ahead, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g4_02.png"
+  },
+  {
+   "file": "g4_03.png",
+   "group": "g4",
+   "seed": 4002,
+   "prompt": "Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g4_03.png"
+  },
+  {
+   "file": "g4_04.png",
+   "group": "g4",
+   "seed": 4003,
+   "prompt": "Vietnamese street at sunset, strong backlight sun glare, silhouettes of pedestrians and cars ahead, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g4_04.png"
+  },
+  {
+   "file": "g4_05.png",
+   "group": "g4",
+   "seed": 4004,
+   "prompt": "Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g4_05.png"
+  },
+  {
+   "file": "g4_06.png",
+   "group": "g4",
+   "seed": 4005,
+   "prompt": "Vietnamese street at sunset, strong backlight sun glare, silhouettes of pedestrians and cars ahead, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false
+  },
+  {
+   "file": "g4_07.png",
+   "group": "g4",
+   "seed": 4006,
+   "prompt": "Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g4_06.png"
+  },
+  {
+   "file": "g4_08.png",
+   "group": "g4",
+   "seed": 4007,
+   "prompt": "Vietnamese street at sunset, strong backlight sun glare, silhouettes of pedestrians and cars ahead, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "dư số lượng"
+  },
+  {
+   "file": "g5_01.png",
+   "group": "g5",
+   "seed": 5000,
+   "prompt": "crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g5_01.png"
+  },
+  {
+   "file": "g5_02.png",
+   "group": "g5",
+   "seed": 5001,
+   "prompt": "crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g5_02.png"
+  },
+  {
+   "file": "g5_03.png",
+   "group": "g5",
+   "seed": 5002,
+   "prompt": "crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g5_03.png"
+  },
+  {
+   "file": "g5_04.png",
+   "group": "g5",
+   "seed": 5003,
+   "prompt": "crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g5_04.png"
+  },
+  {
+   "file": "g5_05.png",
+   "group": "g5",
+   "seed": 5004,
+   "prompt": "crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g5_05.png"
+  },
+  {
+   "file": "g5_06.png",
+   "group": "g5",
+   "seed": 5005,
+   "prompt": "crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g5_06.png"
+  },
+  {
+   "file": "g5_07.png",
+   "group": "g5",
+   "seed": 5006,
+   "prompt": "crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "dư số lượng"
+  },
+  {
+   "file": "g5_08.png",
+   "group": "g5",
+   "seed": 5007,
+   "prompt": "crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "dư số lượng"
+  }
+ ]
+}

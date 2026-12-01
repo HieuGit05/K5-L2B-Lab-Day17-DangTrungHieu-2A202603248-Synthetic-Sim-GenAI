@@ -1,0 +1,213 @@
+{
+ "note": "G1 sinh lại",
+ "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+ "scheduler": "DPMSolverMultistep",
+ "steps": 30,
+ "guidance": 7.5,
+ "size": "768x432",
+ "negative_prompt": "cartoon, anime, illustration, painting, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, text, watermark, logo, aerial view, top-down view",
+ "generated": 20,
+ "kept": 6,
+ "images": [
+  {
+   "file": "cand_01.png",
+   "index": 1,
+   "group": "g1",
+   "seed": 1100,
+   "prompt": "a little girl with a school backpack crossing the street in front of a parked bus, Vietnamese residential street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_04.png"
+  },
+  {
+   "file": "cand_02.png",
+   "index": 2,
+   "group": "g1",
+   "seed": 1101,
+   "prompt": "a child running across the road from behind a parked white bus, Vietnamese street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "xe buýt ở quá xa, có vẻ đang chạy"
+  },
+  {
+   "file": "cand_03.png",
+   "index": 3,
+   "group": "g1",
+   "seed": 1102,
+   "prompt": "a small boy walking out from behind a parked bus onto the road, Vietnamese neighborhood street, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "không có xe buýt"
+  },
+  {
+   "file": "cand_04.png",
+   "index": 4,
+   "group": "g1",
+   "seed": 1103,
+   "prompt": "schoolchildren crossing the road next to a parked school bus, Vietnamese street, morning, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "trẻ đi xe đạp, xe buýt bị cắt ở mép ảnh"
+  },
+  {
+   "file": "cand_05.png",
+   "index": 5,
+   "group": "g1",
+   "seed": 1104,
+   "prompt": "a little girl with a school backpack crossing the street in front of a parked bus, Vietnamese residential street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "không có trẻ em"
+  },
+  {
+   "file": "cand_06.png",
+   "index": 6,
+   "group": "g1",
+   "seed": 1105,
+   "prompt": "a child running across the road from behind a parked white bus, Vietnamese street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "xe buýt đang chạy, trẻ quá nhỏ"
+  },
+  {
+   "file": "cand_07.png",
+   "index": 7,
+   "group": "g1",
+   "seed": 1106,
+   "prompt": "a small boy walking out from behind a parked bus onto the road, Vietnamese neighborhood street, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "xe tải chứ không phải xe buýt"
+  },
+  {
+   "file": "cand_08.png",
+   "index": 8,
+   "group": "g1",
+   "seed": 1107,
+   "prompt": "schoolchildren crossing the road next to a parked school bus, Vietnamese street, morning, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "trẻ quá nhỏ, xe buýt ở xa"
+  },
+  {
+   "file": "cand_09.png",
+   "index": 9,
+   "group": "g1",
+   "seed": 1108,
+   "prompt": "a little girl with a school backpack crossing the street in front of a parked bus, Vietnamese residential street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_01.png"
+  },
+  {
+   "file": "cand_10.png",
+   "index": 10,
+   "group": "g1",
+   "seed": 1109,
+   "prompt": "a child running across the road from behind a parked white bus, Vietnamese street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_03.png"
+  },
+  {
+   "file": "cand_11.png",
+   "index": 11,
+   "group": "g1",
+   "seed": 1110,
+   "prompt": "a small boy walking out from behind a parked bus onto the road, Vietnamese neighborhood street, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_02.png"
+  },
+  {
+   "file": "cand_12.png",
+   "index": 12,
+   "group": "g1",
+   "seed": 1111,
+   "prompt": "schoolchildren crossing the road next to a parked school bus, Vietnamese street, morning, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "trẻ quá nhỏ, xa xe buýt"
+  },
+  {
+   "file": "cand_13.png",
+   "index": 13,
+   "group": "g1",
+   "seed": 1112,
+   "prompt": "a little girl with a school backpack crossing the street in front of a parked bus, Vietnamese residential street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_05.png"
+  },
+  {
+   "file": "cand_14.png",
+   "index": 14,
+   "group": "g1",
+   "seed": 1113,
+   "prompt": "a child running across the road from behind a parked white bus, Vietnamese street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": true,
+   "final_name": "g1_06.png"
+  },
+  {
+   "file": "cand_15.png",
+   "index": 15,
+   "group": "g1",
+   "seed": 1114,
+   "prompt": "a small boy walking out from behind a parked bus onto the road, Vietnamese neighborhood street, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "không thấy trẻ em"
+  },
+  {
+   "file": "cand_16.png",
+   "index": 16,
+   "group": "g1",
+   "seed": 1115,
+   "prompt": "schoolchildren crossing the road next to a parked school bus, Vietnamese street, morning, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "đạt nhưng dư số lượng"
+  },
+  {
+   "file": "cand_17.png",
+   "index": 17,
+   "group": "g1",
+   "seed": 1116,
+   "prompt": "a little girl with a school backpack crossing the street in front of a parked bus, Vietnamese residential street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "xe buýt ở quá xa"
+  },
+  {
+   "file": "cand_18.png",
+   "index": 18,
+   "group": "g1",
+   "seed": 1117,
+   "prompt": "a child running across the road from behind a parked white bus, Vietnamese street, daytime, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "trẻ quá nhỏ trước xe buýt"
+  },
+  {
+   "file": "cand_19.png",
+   "index": 19,
+   "group": "g1",
+   "seed": 1118,
+   "prompt": "a small boy walking out from behind a parked bus onto the road, Vietnamese neighborhood street, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "xe buýt ở quá xa"
+  },
+  {
+   "file": "cand_20.png",
+   "index": 20,
+   "group": "g1",
+   "seed": 1119,
+   "prompt": "schoolchildren crossing the road next to a parked school bus, Vietnamese street, morning, dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting",
+   "nsfw_black": false,
+   "kept": false,
+   "dropped_reason": "đạt nhưng dư số lượng"
+  }
+ ]
+}

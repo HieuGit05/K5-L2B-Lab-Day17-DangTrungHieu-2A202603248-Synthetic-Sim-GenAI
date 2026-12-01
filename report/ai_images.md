@@ -1,7 +1,52 @@
 # Ảnh sinh bằng AI
 
-- Model / công cụ:
-- Prompt (ghi các prompt đã dùng):
-- Số ảnh sinh ra:            Số ảnh giữ lại:
+- Model / công cụ: Stable Diffusion v1.5 (`stable-diffusion-v1-5/stable-diffusion-v1-5`, thư viện `diffusers`, giấy phép CreativeML OpenRAIL-M), chạy trên GPU T4. Lượt 1 (cả 5 nhóm) chạy trên Google Colab; lượt 2 (sinh lại G1) chạy trên Kaggle Notebook. Cấu hình chung: scheduler DPMSolverMultistep, 30 bước, guidance 7.5, ảnh 768×432, fp16. Mỗi ảnh có seed cố định nên sinh lại được. Log đầy đủ (prompt, seed, ảnh giữ hay loại, lý do loại) nằm ở [`ai_images/gen_log.json`](../ai_images/gen_log.json) cho lượt 1 và [`ai_images/gen_log_g1_v2.json`](../ai_images/gen_log_g1_v2.json) cho G1 lượt 2. Các mục G1 trong `gen_log.json` đã bị thay bởi lượt 2.
+- Prompt (ghi các prompt đã dùng): mỗi prompt được nối thêm hậu tố chung `dashcam photo taken from inside a car, eye level, wide angle, photorealistic, realistic lighting`. Negative prompt chung: `cartoon, anime, illustration, painting, 3d render, deformed, distorted, disfigured, extra limbs, bad anatomy, blurry, text, watermark, logo, aerial view, top-down view`. Với các nhóm có nhiều prompt, các prompt được dùng luân phiên. So với prompt gợi ý trong SCENARIO.md, các prompt đã được sửa: thêm chi tiết (ba lô, ô, áo mưa), thêm biến thể ngược sáng cho G4, thêm hậu tố góc nhìn dashcam, và viết lại G1 (xem dưới).
+  - **G1** (trẻ em sau xe buýt). Đây là prompt của **lượt 2**, seed 1100–1119:
+    - `a little girl with a school backpack crossing the street in front of a parked bus, Vietnamese residential street, daytime`
+    - `a child running across the road from behind a parked white bus, Vietnamese street, daytime`
+    - `a small boy walking out from behind a parked bus onto the road, Vietnamese neighborhood street`
+    - `schoolchildren crossing the road next to a parked school bus, Vietnamese street, morning`
+    - Prompt lượt 1 bị bỏ vì 0 ảnh đạt kịch bản: `Vietnamese residential street, a parked bus on the right side, a small child with a school backpack stepping out from behind the bus into the road` và `Vietnamese neighborhood street, parked bus, a young kid running out from behind the parked bus, daytime`. Prompt lượt 2 ngắn hơn, đặt chủ thể "child" lên đầu câu và dùng quan hệ "in front of / next to the bus" dễ hơn. Cách viết này cho kết quả tốt hơn hẳn.
+  - **G2** (đêm mưa, người qua đường), seed 2000–2007:
+    - `Hanoi street at night, heavy rain, a pedestrian with an umbrella crossing the road in front of the car, wet road reflecting street lights and headlights`
+    - `Vietnamese city street at night, heavy rain, people in raincoats crossing the road, wet road reflections, rain drops`
+  - **G3** (ngõ hẹp ban ngày), seed 3000–3007: `narrow Vietnamese alley in daytime, cars parked along the side, several people walking, small shops`
+  - **G4** (sương mù / ngược sáng), seed 4000–4007:
+    - `Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside`
+    - `Vietnamese street at sunset, strong backlight sun glare, silhouettes of pedestrians and cars ahead`
+  - **G5** (giờ tan tầm), seed 5000–5007: `crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians, evening traffic`
+- Số ảnh sinh ra: 60 (lượt 1: 8 ảnh × 5 nhóm = 40; lượt 2: 20 ứng viên G1).            Số ảnh giữ lại: 30 (6 ảnh mỗi nhóm).
+  - **G1:** lượt 1 có 8 ảnh nhưng 0 ảnh đúng kịch bản (có xe buýt thì không có trẻ em, có trẻ thì không có xe buýt), nên bỏ cả lượt. Lượt 2 có 20 ảnh, 8 ảnh đạt, giữ 6. Lý do loại 14 ảnh còn lại:
+    - trẻ quá nhỏ hoặc xa xe buýt: 4 ảnh;
+    - xe buýt ở quá xa hoặc đang chạy: 3 ảnh;
+    - không có trẻ em: 2 ảnh;
+    - không có xe buýt: 1 ảnh;
+    - xe tải bị vẽ thay xe buýt: 1 ảnh;
+    - trẻ đi xe đạp và xe buýt bị cắt ở mép: 1 ảnh;
+    - đạt nhưng dư số lượng: 2 ảnh.
+  - **G2–G5:** sinh 32 ảnh, giữ 24. Có 1 ảnh G4 bị loại vì hỏng; 7 ảnh còn lại không hỏng nhưng bị bỏ vì dư so với giới hạn 6 ảnh mỗi nhóm.
+  - Không ảnh nào bị bộ lọc an toàn làm đen. Tỉ lệ dùng được thấp nhất ở G1 (8/28 ảnh qua hai lượt, khoảng 29%) và cao nhất ở G2, G3 (gần như mọi ảnh đều dùng được).
 - Lỗi thường gặp ở ảnh AI:
+  - **Bỏ qua quan hệ không gian trong prompt.** Đây là lỗi nặng nhất.
+    - G1 lượt 1 không ảnh nào ghép được "trẻ em ló ra sau xe buýt". Ở lượt 2, model vẽ được trẻ em **gần** xe buýt (g1_01: bé gái đeo cặp ngay trước xe buýt đỏ đang đỗ; g1_02: bé chạy ra đường cạnh đầu xe buýt lớn), nhưng **không ảnh nào có trẻ bị xe buýt che một phần**. Đó là ca nguy hiểm nhất của S-01 mà SD 1.5 không tạo được.
+    - G4 sương mù hầu như thiếu "bus, cars, person": g4_01 là đường trống, g4_03 chỉ có xe buýt đỏ bị cắt ở mép trái, g4_05 chỉ có một người rất nhỏ ven đường.
+    - SD 1.5 thể hiện tốt không khí (mưa, sương, hoàng hôn) nhưng yếu ở số lượng và vị trí vật thể.
+  - **Sai góc nhìn dashcam.** Dù đã có `eye level` và negative `aerial view`, nhiều ảnh G5 (g5_01, g5_02, g5_04) vẫn nhìn từ trên cao như chụp từ cầu vượt. Nhiều ảnh G3 có góc ngang tầm người đi bộ trên vỉa hè. Không ảnh nào thấy nắp capo hoặc khung kính xe.
+  - **Bối cảnh "Việt Nam" chung chung.** Nhiều cảnh giống Nam Á hoặc Đông Nam Á nói chung: xe ba bánh kiểu tuk-tuk (g5_05, g5_06), sạp vải kiểu Ấn Độ (g3_02, g3_04), xe tải kiểu jeepney thay cho xe buýt ở một ứng viên G1. Biển hiệu là chữ vô nghĩa, và g5_01 có vệt chữ giống watermark. Riêng g1_05 có bé đội nón lá, là chi tiết Việt Nam hiếm hoi.
+  - **Người và vật thể biến dạng.** Mặt trẻ em bị méo nhẹ, tỉ lệ đầu và thân lạ (g1_06, g1_03). Ở G5, xe ở xa dính vào nhau, người và xe máy lẫn vào nhau, nên khó tách từng vật để vẽ box.
+  - **Ảnh thiên về "đẹp" hơn là "thật".** G2 bão hòa màu neon kiểu ảnh nghệ thuật. g2_06 là ảnh phơi sáng dài có vệt mờ chuyển động, không giống frame dashcam. Mưa chủ yếu thể hiện qua mặt đường phản chiếu, gần như không thấy hạt mưa. Một số ảnh G2 (g2_02, g2_06) không có người dù prompt yêu cầu người băng qua đường.
+  - **Lệch lớp so với nhãn của bài.** Model sinh rất nhiều xe máy và xe đạp (lớp không gán nhãn), trong khi `bus` và `car` đỗ ở G3 lại ít.
 - So với ảnh CARLA, ảnh AI hơn gì và kém gì:
+  - **Hơn:**
+    - Trông thật hơn nhiều: ánh sáng, vật liệu và phản chiếu trên mặt đường ướt (G2) thuyết phục hơn hẳn mặt đường gần như khô của lô CARLA.
+    - Có bối cảnh châu Á và Việt Nam mà bản đồ Town03 không có: ngõ hẹp, dây điện chằng chịt, nhà ống, xe máy dày đặc, nón lá.
+    - Có **trẻ em**, thứ lô CARLA hoàn toàn không có: mọi người đi bộ trong CARLA đều là người lớn, phần lớn cùng một mẫu đồ kaki.
+    - Đa dạng: không có nền lặp lại, có đủ sương mù, ngược sáng, đông đúc, là những tình huống lô CARLA thiếu.
+    - Rẻ và nhanh: khoảng 6 giây một ảnh, không cần dựng cảnh.
+  - **Kém:**
+    - Không có nhãn tự động: phải vẽ box tay, tốn thời gian và dễ sai, đặc biệt với G5. CARLA có sẵn box, mask instance và visibility chính xác theo pixel.
+    - Không điều khiển được tham số: không đặt được khoảng cách xe buýt 10–12 m, độ cao camera 1,6 m, FOV 90°, cường độ mưa hay vị trí người. Phải "quay số" rất nhiều lần (G1 chỉ khoảng 29% ảnh dùng được), và vẫn không có ca trẻ bị xe buýt che một phần. Trong khi đó CARLA đặt được chính xác.
+    - Không có tính liên tục: mỗi ảnh là một cảnh độc lập, không có chuỗi frame, không có depth hay LiDAR.
+    - Có thể sai vật lý hoặc ngữ nghĩa mà khó phát hiện (mặt méo, chữ vô nghĩa, phương tiện không phải của Việt Nam), nên mỗi ảnh đều phải được người duyệt.
+  - **Kết luận:** dùng ảnh AI để tăng đa dạng bối cảnh, điều kiện thời tiết và đối tượng (trẻ em, người Việt Nam), còn CARLA để sinh các ca nguy hiểm cần kiểm soát chính xác vị trí và độ che khuất, kèm nhãn chuẩn. Để có ca "trẻ ló ra sau xe buýt", nên thử model mạnh hơn (SDXL), inpainting trẻ em vào mép xe buýt trong ảnh có sẵn, hoặc ControlNet với bản phác bố cục.
